@@ -1758,7 +1758,7 @@ local sidebar = new("Frame", {
 local sideScroll = new("ScrollingFrame", {
     Parent = sidebar, Size = UDim2.new(1, 0, 1, 0), BackgroundTransparency = 1, BorderSizePixel = 0,
     CanvasSize = UDim2.new(0, 0, 0, 0), AutomaticCanvasSize = Enum.AutomaticSize.Y, ScrollBarThickness = 2,
-    ScrollBarImageColor3 = T.Accent, ScrollBarImageTransparency = 0.3, Padding = 0,
+    ScrollBarImageColor3 = T.Accent, ScrollBarImageTransparency = 0.3,
 })
 new("UIListLayout", {Parent = sideScroll, Padding = UDim.new(0, 4), SortOrder = Enum.SortOrder.LayoutOrder, HorizontalAlignment = Enum.HorizontalAlignment.Center})
 new("UIPadding", {Parent = sideScroll, PaddingTop = UDim.new(0, 8), PaddingBottom = UDim.new(0, 8)})
